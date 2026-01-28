@@ -1,0 +1,38 @@
+.dashboard {
+  min-height: 100vh;
+  background: var(--bg-dark);
+  position: relative;
+}
+
+.dashboard::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: url('../1.avif') center/cover no-repeat;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+.dashboard::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 10, 15, 0.9) 0%, rgba(10, 10, 15, 0.6) 50%, rgba(10, 10, 15, 0.9) 100%);
+  z-index: 0;
+}
+
+.dashboard-main {
+  position: relative;
+  z-index: 1;
+  padding: var(--space-2xl);
+  padding-top: calc(70px + var(--space-2xl));
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .dashboard-main {
+    padding: var(--space-lg);
+    padding-top: calc(70px + var(--space-lg));
+  }
+}
